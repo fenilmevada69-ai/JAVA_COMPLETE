@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="YAC">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/src" />
+    </SOURCES>
+    <excluded>
+      <root url="jar://$PROJECT_DIR$/mysql-connector-j-9.6.0.jar!/" />
+    </excluded>
+    <jarDirectory url="file://$PROJECT_DIR$" recursive="false" />
+  </library>
+</component>
