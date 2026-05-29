@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class royal7{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a[] = new int[5];
+        System.out.println("Address at heap: " + a);
+        for(int i=0; i<a.length; i++)
+        {
+            System.out.print("Enter a["+i+"]: ");
+            a[i] = sc.nextInt();
+        }
+        for(int i=0; i<a.length; i++)
+        {
+            System.out.println("a["+i+"]: " + a[i]);
+        }
+        sc.close();
+    }
+}
