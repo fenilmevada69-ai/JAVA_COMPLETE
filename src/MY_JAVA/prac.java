@@ -30,7 +30,6 @@
 public class prac {
     public static void main(String[] args) {
         String s = "Royal";
-        String s = "Royal";
         s = "Tech";
         System.out.println(s);
     }

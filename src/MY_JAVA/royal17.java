@@ -5,19 +5,19 @@ class Person{
     }
 };
 
-class Student extends Person {
+class Students extends Person {
     public int roll, std;
 
-    Student(String name, int roll, int std) {
+    Students(String name, int roll, int std) {
         super(name);
         this.roll = roll;
         this.std = std;
     }
 };
 
-public class Main{
+public class royal17{
     public static void main(String[] args) {
-        Student s = new Student("Aman", 101, 12);
+        Students s = new Students("Aman", 101, 12);
         System.out.println(s.name);
         System.out.println(s.roll);
         System.out.println(s.std);

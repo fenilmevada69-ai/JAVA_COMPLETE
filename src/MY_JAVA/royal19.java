@@ -2,7 +2,7 @@
 
 public class royal19{
 
-    abstract class Animal{
+    static abstract class Animal{
         public abstract void walks();
     }
 
@@ -19,10 +19,8 @@ public class royal19{
     }
 
     public static void main(String[] args) {
-        Animal a1 = new Animal();
         Animal a2 = new Horse();
         Animal a3 = new Dog();
-        a1.walks();
         a2.walks();
         a3.walks();
     }

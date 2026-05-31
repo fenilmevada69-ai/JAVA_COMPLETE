@@ -13,5 +13,6 @@ public class ifElse{
             System.out.println("Wednesday");
         else
             System.out.println("Some other day");
+        sc.close();
     }
 }

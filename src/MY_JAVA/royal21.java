@@ -28,6 +28,6 @@ public class royal21 {
         }
     }
     public static void main(String[] args) {
-        Student s1 = new Student(10, "Rahul Kumar")
+        Student s1 = new Student(10, "Rahul Kumar");
     }
 }
